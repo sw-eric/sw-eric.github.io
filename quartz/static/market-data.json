@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "refreshed_utc": "2026-11-27T21:58:25Z",
+ "refreshed_utc": "2026-11-28T18:18:00Z",
  "tiles": {
   "UST3M": {
    "key": "UST3M",
@@ -2366,17 +2366,13 @@
    "group": "us_index",
    "unit": "level",
    "decimals": 2,
-   "value": 23585.8,
-   "prev": 23733.54,
-   "chg": -147.74,
-   "chg_pct": -0.6225,
+   "value": 24129.5,
+   "prev": 23585.8,
+   "chg": 543.7,
+   "chg_pct": 2.3052,
    "chg_bp": null,
-   "as_of": "2026-11-25",
+   "as_of": "2026-11-27",
    "spark": [
-    [
-     "2026-09-02",
-     26217.83
-    ],
     [
      "2026-09-03",
      26584.06
@@ -2612,6 +2608,10 @@
     [
      "2026-11-25",
      23585.8
+    ],
+    [
+     "2026-11-27",
+     24129.5
     ]
    ],
    "source": "Nasdaq via FRED",
@@ -2619,7 +2619,7 @@
    "tier": 1,
    "note": "© Nasdaq, Inc.",
    "status": "ok",
-   "last_good": "2026-11-25",
+   "last_good": "2026-11-27",
    "error": null
   },
   "INDU": {
@@ -2890,10 +2890,10 @@
    "group": "us_index",
    "unit": "level",
    "decimals": 2,
-   "value": 2750.2971,
+   "value": 2750.3,
    "prev": 2704.0601,
-   "chg": 46.237,
-   "chg_pct": 1.7099,
+   "chg": 46.2399,
+   "chg_pct": 1.71,
    "chg_bp": null,
    "as_of": "2026-11-27",
    "spark": [
@@ -3135,7 +3135,7 @@
     ],
     [
      "2026-11-27",
-     2750.2971
+     2750.3
     ]
    ],
    "source": "Yahoo Finance",
@@ -3676,17 +3676,13 @@
    "group": "asia",
    "unit": "level",
    "decimals": 2,
-   "value": 57499.1602,
-   "prev": 57011.6211,
-   "chg": 487.5391,
-   "chg_pct": 0.8552,
+   "value": 58711.1094,
+   "prev": 57499.1602,
+   "chg": 1211.9492,
+   "chg_pct": 2.1078,
    "chg_bp": null,
-   "as_of": "2026-11-26",
+   "as_of": "2026-11-27",
    "spark": [
-    [
-     "2026-08-27",
-     66131.9766
-    ],
     [
      "2026-08-28",
      66405.5625
@@ -3922,6 +3918,10 @@
     [
      "2026-11-26",
      57499.1602
+    ],
+    [
+     "2026-11-27",
+     58711.1094
     ]
    ],
    "source": "Yahoo Finance",
@@ -3929,7 +3929,7 @@
    "tier": 2,
    "note": null,
    "status": "ok",
-   "last_good": "2026-11-26",
+   "last_good": "2026-11-27",
    "error": null
   },
   "HSI": {
@@ -3938,17 +3938,13 @@
    "group": "asia",
    "unit": "level",
    "decimals": 2,
-   "value": 22226.8809,
-   "prev": 21966.0098,
-   "chg": 260.8711,
-   "chg_pct": 1.1876,
+   "value": 22694.7695,
+   "prev": 22226.8809,
+   "chg": 467.8886,
+   "chg_pct": 2.1051,
    "chg_bp": null,
-   "as_of": "2026-11-26",
+   "as_of": "2026-11-27",
    "spark": [
-    [
-     "2026-09-02",
-     25311.2109
-    ],
     [
      "2026-09-03",
      25213.3105
@@ -4184,6 +4180,10 @@
     [
      "2026-11-26",
      22226.8809
+    ],
+    [
+     "2026-11-27",
+     22694.7695
     ]
    ],
    "source": "Yahoo Finance",
@@ -4191,7 +4191,7 @@
    "tier": 2,
    "note": null,
    "status": "ok",
-   "last_good": "2026-11-26",
+   "last_good": "2026-11-27",
    "error": null
   },
   "EURUSD": {
@@ -4986,10 +4986,10 @@
    "group": "fx",
    "unit": "fx",
    "decimals": 2,
-   "value": 104.014,
+   "value": 104.01,
    "prev": 103.78,
-   "chg": 0.234,
-   "chg_pct": 0.2255,
+   "chg": 0.23,
+   "chg_pct": 0.2216,
    "chg_bp": null,
    "as_of": "2026-11-27",
    "spark": [
@@ -5231,7 +5231,7 @@
     ],
     [
      "2026-11-27",
-     104.014
+     104.01
     ]
    ],
    "source": "Yahoo Finance",
@@ -5248,10 +5248,10 @@
    "group": "commodities",
    "unit": "level",
    "decimals": 2,
-   "value": 3668.5,
+   "value": 3639.6001,
    "prev": 3593.3999,
-   "chg": 75.1001,
-   "chg_pct": 2.0899,
+   "chg": 46.2002,
+   "chg_pct": 1.2857,
    "chg_bp": null,
    "as_of": "2026-11-27",
    "spark": [
@@ -5493,7 +5493,7 @@
     ],
     [
      "2026-11-27",
-     3668.5
+     3639.6001
     ]
    ],
    "source": "Yahoo Finance",
@@ -6100,6 +6100,12 @@
  },
  "headlines": [
   {
+   "title": "Boris Vujčić: Interview with Kurier",
+   "source": "ECB",
+   "date": "2026-11-28",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+  },
+  {
    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "source": "ECB",
    "date": "2026-11-27",
@@ -6152,12 +6158,6 @@
    "source": "ECB",
    "date": "2026-11-25",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html"
-  },
-  {
-   "title": "Card payments edge past cash in shops; euro area consumers want both",
-   "source": "ECB",
-   "date": "2026-11-25",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html"
   }
  ],
  "calendar": [
