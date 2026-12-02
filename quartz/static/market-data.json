@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "refreshed_utc": "2026-12-02T08:04:04Z",
+ "refreshed_utc": "2026-12-02T11:48:10Z",
  "tiles": {
   "UST3M": {
    "key": "UST3M",
@@ -3938,10 +3938,10 @@
    "group": "asia",
    "unit": "level",
    "decimals": 2,
-   "value": 22645.7598,
+   "value": 22663.3496,
    "prev": 22800.8906,
-   "chg": -155.1308,
-   "chg_pct": -0.6804,
+   "chg": -137.541,
+   "chg_pct": -0.6032,
    "chg_bp": null,
    "as_of": "2026-12-02",
    "spark": [
@@ -4183,7 +4183,7 @@
     ],
     [
      "2026-12-02",
-     22645.7598
+     22663.3496
     ]
    ],
    "source": "Yahoo Finance",
@@ -4986,10 +4986,10 @@
    "group": "fx",
    "unit": "fx",
    "decimals": 2,
-   "value": 104.689,
+   "value": 104.711,
    "prev": 104.72,
-   "chg": -0.031,
-   "chg_pct": -0.0296,
+   "chg": -0.009,
+   "chg_pct": -0.0086,
    "chg_bp": null,
    "as_of": "2026-12-02",
    "spark": [
@@ -5231,7 +5231,7 @@
     ],
     [
      "2026-12-02",
-     104.689
+     104.711
     ]
    ],
    "source": "Yahoo Finance",
@@ -5248,10 +5248,10 @@
    "group": "commodities",
    "unit": "level",
    "decimals": 2,
-   "value": 3637.1001,
+   "value": 3658.2,
    "prev": 3627.7,
-   "chg": 9.4001,
-   "chg_pct": 0.2591,
+   "chg": 30.5,
+   "chg_pct": 0.8408,
    "chg_bp": null,
    "as_of": "2026-12-02",
    "spark": [
@@ -5493,7 +5493,7 @@
     ],
     [
      "2026-12-02",
-     3637.1001
+     3658.2
     ]
    ],
    "source": "Yahoo Finance",
@@ -6100,6 +6100,18 @@
  },
  "headlines": [
   {
+   "title": "ECB publishes new digital euro progress report",
+   "source": "ECB",
+   "date": "2026-12-02",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+  },
+  {
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "source": "ECB",
+   "date": "2026-12-02",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+  },
+  {
    "title": "Piero Cipollone: Interview with The Banker",
    "source": "ECB",
    "date": "2026-12-01",
@@ -6146,18 +6158,6 @@
    "source": "ECB",
    "date": "2026-11-27",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
-  },
-  {
-   "title": "Meeting of 28-29 October 2026",
-   "source": "ECB",
-   "date": "2026-11-26",
-   "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
-  },
-  {
-   "title": "Economic Outlook (November 2026)",
-   "source": "Bank of Korea",
-   "date": "2026-11-26",
-   "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067094&menuNo=400423"
   }
  ],
  "calendar": [
