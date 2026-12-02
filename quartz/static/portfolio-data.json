@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-11-28T18:16:57Z",
-  "data_date": "2026-11-27",
+  "as_of": "2026-12-02T08:03:19Z",
+  "data_date": "2026-12-01",
   "inception_date": "2026-06-24",
   "base_currency": "USD",
   "account": {
     "starting_capital": 1500.0,
-    "net_liquidation": 1327.28,
-    "total_return_pct": -11.51,
-    "cash": 1025.05,
-    "invested": 302.23,
-    "cash_pct": 77.23,
-    "invested_pct": 22.77,
-    "unrealized_pnl": 0.51,
+    "net_liquidation": 1351.3,
+    "total_return_pct": -9.91,
+    "cash": 594.31,
+    "invested": 756.99,
+    "cash_pct": 43.98,
+    "invested_pct": 56.02,
+    "unrealized_pnl": 24.53,
     "realized_pnl": -183.31
   },
   "equity_curve": [
@@ -466,21 +466,43 @@
     {
       "date": "2026-11-27",
       "nav": 1327.28
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 1334.34
+    },
+    {
+      "date": "2026-12-01",
+      "nav": 1351.3
     }
   ],
   "positions": [
+    {
+      "symbol": "EWY",
+      "name": "ISHARES MSCI SOUTH KOREA ETF",
+      "opened": "2026-11-30",
+      "qty": 3.0,
+      "avg_cost": 143.58,
+      "price": 149.04,
+      "market_value": 447.12,
+      "unrealized_pnl": 16.38,
+      "unrealized_pct": 3.8,
+      "weight_pct": 33.09,
+      "days_held": 2,
+      "daily_pnl": null
+    },
     {
       "symbol": "SNPS",
       "name": "SYNOPSYS INC",
       "opened": "2026-08-14",
       "qty": 0.4796,
       "avg_cost": 419.07,
-      "price": 420.07,
-      "market_value": 201.47,
-      "unrealized_pnl": 0.48,
-      "unrealized_pct": 0.24,
-      "weight_pct": 15.18,
-      "days_held": 106,
+      "price": 435.92,
+      "market_value": 209.07,
+      "unrealized_pnl": 8.08,
+      "unrealized_pct": 4.02,
+      "weight_pct": 15.47,
+      "days_held": 110,
       "daily_pnl": null
     },
     {
@@ -489,18 +511,18 @@
       "opened": "2026-09-28",
       "qty": 2.0,
       "avg_cost": 50.37,
-      "price": 50.38,
-      "market_value": 100.76,
-      "unrealized_pnl": 0.03,
-      "unrealized_pct": 0.03,
-      "weight_pct": 7.59,
-      "days_held": 61,
+      "price": 50.4,
+      "market_value": 100.8,
+      "unrealized_pnl": 0.07,
+      "unrealized_pct": 0.07,
+      "weight_pct": 7.46,
+      "days_held": 65,
       "daily_pnl": null
     }
   ],
   "insights": [
-    "Down 11.51% since inception ($1,500 \u2192 $1,327.28 net liquidation) across 2 open positions \u2014 realized P&L is $-183.31, so part of the return is already locked in.",
-    "77.2% of the book ($1,025.05) is sitting in cash. For a thesis built on concentrated long equity, that's a meaningful drag if it stays idle much longer.",
-    "No trades since Sep 28 \u2014 61+ days of pure holding with no adds, trims, or exits across any position."
+    "Down 9.91% since inception ($1,500 \u2192 $1,351.30 net liquidation) across 3 open positions \u2014 realized P&L is $-183.31, so part of the return is already locked in.",
+    "SYNOPSYS INC (SNPS) is doing the work: +4.0% unrealized on a $209 position, while EWY \u2014 the largest position at 33% of NAV \u2014 is at +3.8%. Position size isn't tracking conviction yet.",
+    "44.0% of the book ($594.31) is sitting in cash. For a thesis built on concentrated long equity, that's a meaningful drag if it stays idle much longer."
   ]
 }
